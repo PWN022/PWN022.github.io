@@ -1,6 +1,6 @@
-export const SITE_TITLE = "!W0ND3R";
+export const SITE_TITLE = "Xyllen";
 export const SITE_DESCRIPTION = "Just Wondering...";
-export const AUTHOR = "iW0ND3R";
+export const AUTHOR = "Xyllen";
 export const SITE_URL = "https://bound2.space";
 export const SITE_START_DATE = "2026-07-30"; // 建站日期，用于运行时长
 
